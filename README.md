@@ -50,6 +50,19 @@ kNN had the lowest RMSE among these three baselines. These results indicate mode
 
 The combined dataset contains 6,497 records, including 1,177 exact duplicate rows. Duplicates are reported but retained in this baseline; they may affect evaluation. The target is an ordinal sensory score treated as a regression target. Results do not establish causal relationships. Consider deduplication, repeated splits, and further model tuning as future extensions.
 
+
+## Visual exploration
+
+### Wine quality score distribution
+
+![Wine quality score distribution](images/wine-quality-distribution.svg)
+
+### Correlation with quality
+
+![Correlation with wine quality](images/correlation-with-quality.svg)
+
+These charts are descriptive summaries of the combined UCI red and white wine dataset.
+
 ## Tools
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook.
